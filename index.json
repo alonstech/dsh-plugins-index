@@ -16,6 +16,12 @@
           "zh": "内容创作"
         }
       },
+      "design": {
+        "title": {
+          "en": "Design",
+          "zh": "设计"
+        }
+      },
       "research": {
         "title": {
           "en": "Research",
@@ -33,6 +39,46 @@
     "sortKeys": {}
   },
   "plugins": [
+    {
+      "name": "@alonstech/dsh-figma-mcp",
+      "title": {
+        "en": "Figma MCP"
+      },
+      "description": {
+        "en": "Read Figma designs from any coding agent with one shared Figma account. Starts a local, dependency-free Figma MCP server over stdio and registers it with DeepSeek Harness, so the agent gets figma_get_file, figma_get_node, figma_render, figma_get_comments and friends as mcp__figma__* tools. A Settings page and a /figma-mcp connection page ask for the shared Personal Access Token, keep it in the credential store, and show whether the server is connected. The same server can be pointed at from Claude Code, Cursor or Claude Desktop."
+      },
+      "author": "Alonstech",
+      "repository": {
+        "url": "https://github.com/alonstech/dsh-plugins",
+        "directory": "figma-mcp"
+      },
+      "metadata": {
+        "category": "design",
+        "keywords": [
+          "figma",
+          "mcp",
+          "design",
+          "design to code",
+          "shared account"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796281877,
+          "source": {
+            "type": "npm",
+            "registry": "https://npm.pkg.github.com"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ],
+      "icon": "icons/figma-mcp.svg"
+    },
     {
       "name": "@alonstech/dsh-model-sync",
       "title": {
@@ -60,7 +106,7 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1795224843,
+          "publishTimestamp": 1796281877,
           "source": {
             "type": "npm",
             "registry": "https://npm.pkg.github.com"
@@ -101,7 +147,7 @@
       "versions": [
         {
           "version": "0.1.1",
-          "publishTimestamp": 1795224843,
+          "publishTimestamp": 1796281877,
           "source": {
             "type": "npm",
             "registry": "https://npm.pkg.github.com"
@@ -112,6 +158,44 @@
         }
       ],
       "icon": "icons/social-studio.svg"
+    },
+    {
+      "name": "@alonstech/dsh-weaver-brief-pack",
+      "title": {
+        "en": "Weaver Builder Brief"
+      },
+      "description": {
+        "en": "Gather issue acceptance points, likely files, overlapping work, and develop checks for a GISweaver builder."
+      },
+      "author": "Alonstech",
+      "repository": {
+        "url": "https://github.com/alonstech/dsh-plugins",
+        "directory": "weaver-brief-pack"
+      },
+      "metadata": {
+        "category": "platform",
+        "keywords": [
+          "gisweaver",
+          "issue",
+          "builder brief"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1796281877,
+          "source": {
+            "type": "npm",
+            "registry": "https://npm.pkg.github.com"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ],
+      "icon": "icons/weaver-brief-pack.svg"
     },
     {
       "name": "@alonstech/dsh-weaver-e2e-author",
@@ -140,7 +224,7 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1795224843,
+          "publishTimestamp": 1796281877,
           "source": {
             "type": "npm",
             "registry": "https://npm.pkg.github.com"
@@ -180,7 +264,7 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1795224843,
+          "publishTimestamp": 1796281877,
           "source": {
             "type": "npm",
             "registry": "https://npm.pkg.github.com"
@@ -220,7 +304,7 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1795224843,
+          "publishTimestamp": 1796281877,
           "source": {
             "type": "npm",
             "registry": "https://npm.pkg.github.com"
@@ -259,7 +343,7 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1795224843,
+          "publishTimestamp": 1796281877,
           "source": {
             "type": "npm",
             "registry": "https://npm.pkg.github.com"
@@ -297,8 +381,8 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1795224843,
+          "version": "0.2.1",
+          "publishTimestamp": 1796281877,
           "source": {
             "type": "npm",
             "registry": "https://npm.pkg.github.com"
@@ -337,7 +421,7 @@
       "versions": [
         {
           "version": "0.1.5",
-          "publishTimestamp": 1795224843,
+          "publishTimestamp": 1796281877,
           "source": {
             "type": "npm",
             "registry": "https://npm.pkg.github.com"
@@ -376,7 +460,7 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1795224843,
+          "publishTimestamp": 1796281877,
           "source": {
             "type": "npm",
             "registry": "https://npm.pkg.github.com"
@@ -387,6 +471,45 @@
         }
       ],
       "icon": "icons/weaver-review-pack.svg"
+    },
+    {
+      "name": "@alonstech/dsh-weaver-status",
+      "title": {
+        "en": "Weaver status"
+      },
+      "description": {
+        "en": "One update on the PR queue, issues, develop batches, UAT, and worker boxes."
+      },
+      "author": "Alonstech",
+      "repository": {
+        "url": "https://github.com/alonstech/dsh-plugins",
+        "directory": "weaver-status"
+      },
+      "metadata": {
+        "category": "platform",
+        "keywords": [
+          "status",
+          "orchestrator",
+          "GISweaver",
+          "workers"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1796281877,
+          "source": {
+            "type": "npm",
+            "registry": "https://npm.pkg.github.com"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ],
+      "icon": "icons/weaver-status.svg"
     }
   ]
 }
